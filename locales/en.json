@@ -1,0 +1,208 @@
+{
+  "code": "en",
+  "name": "English",
+  "prefix": "/en/",
+  "other": "bg",
+  "seoSuffix": "Bet365 Casino Guide",
+  "navLabels": {
+    "bonuses": "Bonuses",
+    "app": "App",
+    "betting": "Betting",
+    "casino": "Casino",
+    "slots": "Slots",
+    "slots/live-casino": "Live Casino",
+    "providers": "Providers",
+    "faq": "FAQ"
+  },
+  "login": "Login",
+  "signup": "Signup",
+  "readReview": "Read Review",
+  "viewBonuses": "View Bonuses",
+  "homeTitle": "Bet365 Casino Guide - Online Slots, RTP and Live Casino Explained",
+  "homeDescription": "Bet365 is an informational casino and slots guide covering online slots, RTP, volatility, providers, live casino, crash games and casino bonuses.",
+  "disclaimer": "Bet365 is an informational guide about online casino games, slot categories, RTP, volatility, providers and responsible casino play. Content is intended for users aged 18+.",
+  "copyright": "© 2026 Bet365. All rights reserved. Play Responsibly 18+.",
+  "age": "18+ informational content",
+  "breadcrumbHome": "Home",
+  "ctaTitle": "Use this Bet365 Casino Guide as a slot research checklist",
+  "ctaText": "Compare RTP ranges, volatility, bonus features, providers, free spins, mobile casino access and responsible play reminders before choosing a game category.",
+  "ctaButton": "Explore Guide",
+  "relatedTitle": "Related guides",
+  "tableNote": "Casino game information is educational and may change over time.",
+  "faqTitle": "Frequently Asked Questions",
+  "responsibleTitle": "Responsible Gaming",
+  "responsible": "Gambling involves financial risk and should only be considered by adults aged 18 or older. This website does not provide real money gaming, deposits, account creation, financial advice or guaranteed outcomes. Readers should set time and budget limits, avoid chasing losses and use responsible play tools where available.",
+  "keywords": "online casino, casino slots, online slots, slot games, RTP, volatility, slot providers, Pragmatic Play, Play'n GO, Hacksaw Gaming, BGaming, Evolution, Spribe, jackpot slots, bonus buy slots, Megaways slots, free spins, live casino, crash games, mobile casino, casino bonuses",
+  "infoRows": [
+    [
+      "Official Website",
+      "bet365.com"
+    ],
+    [
+      "Site Type",
+      "Informational casino and slots guide"
+    ],
+    [
+      "Languages",
+      "English, Bulgarian"
+    ],
+    [
+      "Platforms",
+      "Desktop, mobile web"
+    ],
+    [
+      "Topics",
+      "Online slots, RTP, volatility, providers, live casino, bonuses"
+    ],
+    [
+      "Currency",
+      "EUR"
+    ],
+    [
+      "Responsible Gaming",
+      "18+ information and responsible play reminders"
+    ],
+    [
+      "Last Update",
+      "2026"
+    ]
+  ],
+  "onboarding": [
+    "Choose an online casino or slot category to research.",
+    "Check the RTP, volatility and feature description.",
+    "Review the provider, game type and bonus mechanics.",
+    "Compare free spins, jackpot or bonus buy conditions.",
+    "Read mobile casino and responsible play notes.",
+    "Use the information as a guide, not a promise of results."
+  ],
+  "markets": [
+    [
+      "Sports Betting",
+      "Sports betting content explains how markets are presented for football, basketball, tennis and other events without mixing in casino mechanics."
+    ],
+    [
+      "Football Betting",
+      "Football betting pages focus on match winner, handicap betting, over/under betting, accumulators and betting odds terminology."
+    ],
+    [
+      "Basketball Betting",
+      "Basketball betting guidance covers spreads, totals, quarters, live betting movement and how fast scoring can affect odds."
+    ],
+    [
+      "Tennis Betting",
+      "Tennis betting content explains match winner, set betting, surfaces, schedules and live betting momentum in a sports-only context."
+    ],
+    [
+      "Live Betting",
+      "Live betting pages describe in-play odds, suspended markets, quick price movement and the need for strict limits during events."
+    ],
+    [
+      "Betting Odds",
+      "Betting odds content explains decimal odds, implied probability, margin and why odds are not predictions or guarantees."
+    ],
+    [
+      "Virtual Sports",
+      "Virtual sports pages describe simulated events, random outcomes and why they should be treated as entertainment only."
+    ]
+  ],
+  "casinoItems": [
+    "online slots",
+    "jackpot slots",
+    "live casino",
+    "classic slots",
+    "instant games",
+    "table games",
+    "bonus buy slots",
+    "high volatility slots",
+    "low volatility slots"
+  ],
+  "slotCategories": [
+    "Fruit Slots",
+    "Megaways-style Slots",
+    "Bonus Buy Slots",
+    "High RTP Slots",
+    "Live Dealer Games"
+  ],
+  "bonusRows": [
+    [
+      "Welcome Bonus",
+      "Introductory offer for new users",
+      "Terms should be reviewed"
+    ],
+    [
+      "Free Spins",
+      "Spins for selected slot games",
+      "Provider limitations may apply"
+    ],
+    [
+      "Cashback",
+      "Return on part of losses",
+      "Conditions may apply"
+    ],
+    [
+      "Reload Bonus",
+      "Bonus for returning users",
+      "Campaign dependent"
+    ]
+  ],
+  "paymentRows": [
+    [
+      "Bank Card",
+      "Instant",
+      "Up to 24 hours",
+      "EUR"
+    ],
+    [
+      "Bank Transfer",
+      "1-3 business days",
+      "1-5 business days",
+      "EUR"
+    ],
+    [
+      "E-wallet",
+      "Instant",
+      "Up to 24 hours",
+      "EUR"
+    ],
+    [
+      "Crypto",
+      "Depends on network",
+      "Depends on network",
+      "BTC / ETH / USDT"
+    ]
+  ],
+  "faqs": [
+    [
+      "What is Bet365?",
+      "Bet365 is presented here as an informational casino and slots guide covering online slots, RTP, volatility, providers, bonuses and mobile casino topics."
+    ],
+    [
+      "Is Bet365 a real casino?",
+      "This website is an information portal. It does not operate casino games, deposits, withdrawals, real accounts or real-money gameplay."
+    ],
+    [
+      "What does RTP mean?",
+      "RTP is the theoretical long-term return percentage of a game. It is useful for comparison, but it does not predict short-term results."
+    ],
+    [
+      "What casino games are covered on Bet365?",
+      "The casino section covers online slots, jackpot slots, live casino, crash games, Megaways slots, bonus buy slots and provider-focused game categories."
+    ],
+    [
+      "Which providers are discussed?",
+      "The content references providers such as Pragmatic Play, Play'n GO, Hacksaw Gaming, BGaming, Evolution and Spribe as examples of casino game styles."
+    ],
+    [
+      "Are free spins guaranteed?",
+      "No. Free spins and casino bonuses depend on terms, eligibility, wagering rules, expiry dates and provider limitations."
+    ],
+    [
+      "Is casino play risky?",
+      "Yes. Casino games involve financial risk. RTP and volatility are educational concepts, not guarantees of winnings."
+    ],
+    [
+      "What languages are available?",
+      "The website is available in English and Bulgarian, with localized casino and slots information."
+    ]
+  ]
+}
